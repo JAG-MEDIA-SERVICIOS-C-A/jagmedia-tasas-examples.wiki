@@ -34,7 +34,10 @@ mediana de 5 anuncios válidos por exchange, mediana entre exchanges.
 - **Crear cuenta gratis:** `jagmedia.com.ve/registro.php`
 - **Documentación:** `jagmedia.com.ve/api-docs.php`
 - **Precios:** `jagmedia.com.ve/precios.php`
-- **Ejemplos:** este repo (`python/`, `javascript/`, `php/`, `curl/`)
+- **Ejemplos:** este repo (`python/`, `javascript/`, `php/`, `curl/`, `webhooks/`)
+- **Colección Postman:** `postman/JAG-Media-Tasas.postman_collection.json` — importable
+- **Respuestas reales:** `samples/` — JSON capturados en vivo sin registrarse
+- **Códigos de error:** `ERRORS.md` — 401/403/422/429/503 documentados
 
 ## Contacto
 
